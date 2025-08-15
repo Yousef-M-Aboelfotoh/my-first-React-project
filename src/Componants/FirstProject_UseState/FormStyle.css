@@ -1,0 +1,83 @@
+
+.containerForm{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    margin-top: 60px;
+
+   
+}
+
+#modal{
+    background-color: rgba(255, 255, 255, 0.6) ;
+    position: absolute;
+    width: 90%;
+    color: green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#modal-content{
+    width: 100%;
+}
+.form{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-radius: 4px;
+    background-color: #ddf4f7ff;
+    color: #26989C;
+    
+   
+}
+.FormStyle{
+    width: 80%;
+    display: flex;
+    justify-items: center;
+    justify-content: start;
+    margin: 10px 5px;
+    border-radius: 4px;
+
+
+}
+.FormStyle label{
+    flex: 1;
+    font-weight: 800;
+    border-radius: 4px;
+    margin-right: 15px;
+
+
+}
+.FormStyle input,
+.FormStyle select{
+    flex: 3;
+    border-radius: 4px;
+    height: 25px;
+    
+}
+.containerForm button{
+    padding: 10px 15px;
+    margin-top: 10px;
+    border-radius: 4px;
+    border: none;
+    background-color: antiquewhite;
+    font-weight: 600;
+    cursor: pointer;
+}
+.containerForm button:hover{
+    background-color: rgba(0, 0, 0, 0.2);
+    color: #fff;
+    transition: 0.6s;
+    -webkit-transition: 0.6s;
+    -moz-transition: 0.6s;
+    -ms-transition: 0.6s;
+    -o-transition: 0.6s;
+}
+.desabled{
+    background-color: gray !important;
+}
